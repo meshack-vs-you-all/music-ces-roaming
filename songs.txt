@@ -1,0 +1,33 @@
+# Add your YouTube URLs, YouTube Music URLs, or search queries here!
+# Example of a search query:
+# ytsearch:Daft Punk Harder Better Faster Stronger
+
+ytsearch:Gotye Somebody That I Used To Know
+ytsearch:Coldplay Hymn for the Weekend
+ytsearch:Dua Lipa Levitating feat DaBaby
+ytsearch:Avicii Wake Me Up
+ytsearch:Lorde Royals
+ytsearch:Pharrell Williams Happy
+ytsearch:Eminem Lose Yourself
+ytsearch:Kanye West Stronger
+ytsearch:Rihanna Umbrella
+ytsearch:Jay-Z Empire State of Mind
+ytsearch:Imagine Dragons Enemy
+ytsearch:Kanye West My Beautiful Dark Twisted Fantasy Full Album
+ytsearch:Calvin Harris Summer
+ytsearch:Wale - My Love ft. Major Lazer, WizKid & Dua Lipa
+ytsearch:Shakira Waka Waka This Time for Africa
+ytsearch:Lil Wayne feat Bruno Mars Mirror
+ytsearch:K'naan Wavin' Flag Coca-Cola Celebration Mix
+ytsearch:Snoop Dogg & Wiz Khalifa Young, Wild & Free
+ytsearch:OneRepublic Counting Stars
+ytsearch:Clean Bandit Rather Be feat Jess Glynne
+ytsearch:John Newman Love Me Again
+ytsearch:Zedd & Alessia Cara Stay
+ytsearch:Joshua Baraka Dalilah
+ytsearch:Joshua Baraka Nana
+ytsearch:Joshua Baraka feat Magixx & King Promise - Nana Remix
+ytsearch:Joshua Baraka Omwana
+ytsearch:Avicii The Nights
+ytsearch:Imagine Dragons On Top of the World
+ytsearch:The Naked and Famous Young Blood

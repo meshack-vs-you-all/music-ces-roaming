@@ -1,0 +1,6 @@
+# Ignore downloaded media
+mp3s/
+
+# Ignore the yt-dlp executable (better to redownload per OS)
+yt-dlp
+yt-dlp.exe
